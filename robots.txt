@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://sultanofniyyat.github.io/gobbly-io/sitemap.xml
+Sitemap: https://sultanofniyyat.github.io/puzzle-jar/sitemap.xml
